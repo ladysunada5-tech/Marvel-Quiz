@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="glass-card" style="text-align: center;">
+    <h1 style="font-size: 4rem;"><span class="marvel-text">Marvel</span><br>Cinematic Quiz</h1>
+    <p>Are you worthy of Mjolnir? Test your knowledge.</p>
+    <a href="{{ url_for('quiz', q_id=0) }}" class="btn" style="text-align: center; background: var(--marvel-red); margin-top: 20px;">Assemble</a>
+</div>
+{% endblock %}
